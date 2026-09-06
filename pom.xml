@@ -5,7 +5,7 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>2.7.2</version>
+		<version>4.0.0</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.cosium.spring.data</groupId>
@@ -14,8 +14,9 @@
 	<name>Spring Data JPA Entity Graph Sample Project</name>
 	<description>Demo project for Spring Data JPA Entity Graph</description>
 	<properties>
-		<java.version>17</java.version>
-		<spring-data-jpa-entity-graph.version>2.7.3</spring-data-jpa-entity-graph.version>
+		<java.version>21</java.version>
+		<spring-data-jpa-entity-graph.version>4.0.5-SNAPSHOT</spring-data-jpa-entity-graph.version>
+		<hibernate.version>7.4.6.Final</hibernate.version>
 	</properties>
 	<dependencies>
 		<dependency>
@@ -33,8 +34,14 @@
 			<version>${spring-data-jpa-entity-graph.version}</version>
 		</dependency>
 		<dependency>
-			<groupId>org.hibernate</groupId>
-			<artifactId>hibernate-jpamodelgen</artifactId>
+			<groupId>org.hibernate.orm</groupId>
+			<artifactId>hibernate-processor</artifactId>
+			<version>${hibernate.version}</version>
+			<scope>provided</scope>
+		</dependency>
+		<dependency>
+			<groupId>jakarta.xml.bind</groupId>
+			<artifactId>jakarta.xml.bind-api</artifactId>
 			<scope>provided</scope>
 		</dependency>
 		<dependency>

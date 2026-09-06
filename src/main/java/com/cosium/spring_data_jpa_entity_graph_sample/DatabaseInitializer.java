@@ -1,5 +1,9 @@
 package com.cosium.spring_data_jpa_entity_graph_sample;
 
+import com.cosium.spring_data_jpa_entity_graph_sample.model.Brand;
+import com.cosium.spring_data_jpa_entity_graph_sample.model.Product;
+import com.cosium.spring_data_jpa_entity_graph_sample.repository.BrandRepository;
+import com.cosium.spring_data_jpa_entity_graph_sample.repository.ProductRepository;
 import org.springframework.context.SmartLifecycle;
 import org.springframework.stereotype.Component;
 
